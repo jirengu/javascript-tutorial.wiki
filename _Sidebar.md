@@ -2,11 +2,11 @@
 * [引用类型](https://github.com/jirengu/javascript-tutorial/wiki/%E5%BC%95%E7%94%A8%E7%B1%BB%E5%9E%8B)
 * [函数作用域链](https://github.com/jirengu/javascript-tutorial/wiki/%E5%87%BD%E6%95%B0%E4%BD%9C%E7%94%A8%E5%9F%9F%E9%93%BE)
 * [闭包](https://github.com/jirengu/javascript-tutorial/wiki/%E9%97%AD%E5%8C%85)
-* 跨域
+* [跨域](https://github.com/jirengu/javascript-tutorial/wiki/%E8%B7%A8%E5%9F%9F)
+* [Cookie 和 Session]()
 * 面向对象
 * this
 * 继承
 * 安全
 * 性能优化
-* Cookie 和 Session
 * HTTP
