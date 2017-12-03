@@ -1,4 +1,4 @@
-* 声明前置
+* [声明前置](https://github.com/jirengu/javascript-tutorial/wiki/%E5%A3%B0%E6%98%8E%E5%89%8D%E7%BD%AE)
 * [引用类型](https://github.com/jirengu/javascript-tutorial/wiki/%E5%BC%95%E7%94%A8%E7%B1%BB%E5%9E%8B)
 * 函数作用域链
 * 闭包
